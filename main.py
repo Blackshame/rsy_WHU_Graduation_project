@@ -1,5 +1,4 @@
 
-
 import os
 import cv2
 import numpy as np
@@ -25,7 +24,7 @@ PLATE_CONFIG = {
         ("bottom_main", 0.1, 0.5, 0.9, 0.95),
     ],
     "dh2": [
-        ("top_left", 0.2, 0.1, 0.55, 0.45),
+        ("top_left", 0.2, 0.1, 0.551, 0.45),
         ("top_right", 0.6, 0.1, 0.95, 0.45),
         ("bottom_left", 0.2, 0.55, 0.45, 1.0),
         ("bottom_right", 0.48, 0.55, 0.8, 1.0),
