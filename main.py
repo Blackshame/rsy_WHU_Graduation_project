@@ -134,7 +134,7 @@ FOOD_HEIGHT_PRIOR = {
     "Sweet_and_sour_fish": 3.0,
     "Braised_Hairtail_in_Brown_Sauce": 2.5, # 带鱼
     "Sauteed_Shrimp_meat": 2.5,
-    "Shrimp_broccoli": 2.5,
+    "Shrimp_broccoli": 2.4,
     "Cheese_Shrimp_Meat": 2.5,
     "Spicy_crayfish": 3.5, # 小龙虾
     "Spicy_shrimp": 2.5,
